@@ -1,0 +1,12 @@
+name: kiswahili_with_sir_hamed
+description: Learn Kiswahili with Sir Hamed
+author: Hamed Olang
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  uses-material-design: true
